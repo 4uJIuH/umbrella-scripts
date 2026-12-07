@@ -609,39 +609,39 @@ This third-party library is by qfun (qfun_g9s), not my script.
 <!-- stats:start -->
 | script | downloads | latest |
 | --- | --- | --- |
-| [Auto Support Buy](scripts/auto_support_buy) | 186 | `auto-support-buy-v1.1.0` |
-| [Tinker Turret Dodge](scripts/tinker_turret_dodge) | 229 | `tinker-turret-dodge-v1.1.5` |
+| [Auto Support Buy](scripts/auto_support_buy) | 187 | `auto-support-buy-v1.1.0` |
+| [Tinker Turret Dodge](scripts/tinker_turret_dodge) | 230 | `tinker-turret-dodge-v1.1.5` |
 | [Tinker Auto Farm](scripts/tinker_auto_farm) | 80 | `tinker-auto-farm-v1.0.4` |
 | [Auto Shackleshot](scripts/auto_shackleshot) | 81 | `auto-shackleshot-v1.0.0` |
-| [Auto Spark](scripts/auto_spark) | 169 | `auto-spark-v1.0.0` |
+| [Auto Spark](scripts/auto_spark) | 173 | `auto-spark-v1.0.0` |
 | [Rune Destruction](scripts/rune_destruction) | 93 | `rune-destruction-v1.0.2` |
-| [Earth Spirit Kick Combo](scripts/earth_spirit_kick_combo) | 92 | `earth-spirit-kick-combo-v1.0.0` |
+| [Earth Spirit Kick Combo](scripts/earth_spirit_kick_combo) | 93 | `earth-spirit-kick-combo-v1.0.0` |
 | [HP/Mana 67 Ping](scripts/hp_mana_67_ping) | 77 | `hp-mana-67-ping-v1.0.1` |
 | [Spirit Bear Pull](scripts/spirit_bear_pull) | 91 | `spirit-bear-pull-v1.0.0` |
 | [Dorman Combo Assistant](scripts/dorman_combo_assistant) | 4 | `dorman-combo-assistant-v1.0.0` |
 | [Rem Assistant](scripts/rem_assistant) | 2 | `rem-assistant-v1.0.0` |
-| [Souls Vault / Rem's Tunnel ESP](scripts/vault_tunnel_esp) | 1 | `vault-tunnel-esp-v1.0.0` |
-| [qLocalization](scripts/q_localizer) | 788 | `q-localizer-v1.0.0` |
-| [Script Manager](scripts/script_manager) | 1758 | `script-manager-v2.14.3` |
-| [Dynamic Island](scripts/dynamic_island_dota) | 1081 | `v3.0.1` |
+| [Souls Vault / Rem's Tunnel ESP](scripts/vault_tunnel_esp) | 2 | `vault-tunnel-esp-v1.0.0` |
+| [qLocalization](scripts/q_localizer) | 792 | `q-localizer-v1.0.0` |
+| [Script Manager](scripts/script_manager) | 1762 | `script-manager-v2.14.3` |
+| [Dynamic Island](scripts/dynamic_island_dota) | 1092 | `v3.0.1` |
 | [Tinker Smart Escape](scripts/tinker_smart_escape) | 66 | `tinker-smart-escape-v1.0.0` |
 | [Lane Pull](scripts/lane_pull) | 449 | `lane-pull-v1.0.4` |
 | [DS Spot Block](scripts/ds_spot_block) | 86 | `ds-spot-block-v1.0.1` |
-| [Custom Background](scripts/custom_background) | 157 | `custom-background-v1.0.0` |
+| [Custom Background](scripts/custom_background) | 158 | `custom-background-v1.0.0` |
 | [Auto Stack](scripts/auto_stack) | 292 | `auto-stack-v1.1.0` |
-| [Draft Helper](scripts/draft_helper) | 2586 | `draft-helper-v2.0.0-beta.22` |
-| [MusicUI](scripts/musicui) | 1200 | `musicui-v1.0.8` |
-| [Umbrella Lua Developer Skill](scripts/umbrella_lua) | 388 | `umbrella-lua-v1.0.4` |
+| [Draft Helper](scripts/draft_helper) | 2587 | `draft-helper-v2.0.0-beta.22` |
+| [MusicUI](scripts/musicui) | 1207 | `musicui-v1.0.8` |
+| [Umbrella Lua Developer Skill](scripts/umbrella_lua) | 390 | `umbrella-lua-v1.0.4` |
 | [Custom Stats](scripts/custom_stats) | 90 | `custom-stats-v1.0.0` |
 | [Bloodrage AutoCast](scripts/bloodrage_autocast) | 35 | `bloodrage-autocast-v1.0.0` |
 | [Naga PT Abuse](scripts/naga_pt_abuse) | 83 | `naga-pt-abuse-v1.0.0` |
-| [Auto Aegis Mover](scripts/auto_aegis_mover) | 135 | `auto-aegis-mover-v1.0.0` |
+| [Auto Aegis Mover](scripts/auto_aegis_mover) | 136 | `auto-aegis-mover-v1.0.0` |
 | [Anti-Rubick](scripts/anti_rubick) | 78 | `anti-rubick-v1.0.0` |
 | [Arc Warden Blocker](scripts/arc_warden_blocker) | 79 | `arc-warden-blocker-v1.0.0` |
 | [Invoker Combo Switcher](scripts/invoker_combo_switcher) | 50 | `invoker-combo-switcher-v1.0.0` |
 | [Magnus Skewer Ally](scripts/magnus_skewer_ally) | 41 | `magnus-skewer-ally-v1.0.0` |
 | [Better Better Techies Combo](scripts/better_better_techies_combo) | 247 | `better-better-techies-combo-v1.1.0` |
-| [Chat Translator](scripts/chat_translator) | 158 | `chat-translator-v1.0.0` |
+| [Chat Translator](scripts/chat_translator) | 160 | `chat-translator-v1.0.0` |
 | [Hero Grid](scripts/hero_grid) | 5 | `hero-grid-v1.0.0` |
 | [Weather](scripts/weather) | 71 | `weather-v1.0.0` |
 | [Visage Familiar TP Helper](scripts/visage_familiar_tp) | 46 | `visage-familiar-tp-v1.0.0` |
@@ -655,16 +655,16 @@ This third-party library is by qfun (qfun_g9s), not my script.
 | [Action Recorder](scripts/action_recorder) | 17 | `action-recorder-v1.0.0` |
 | [Io Overcharge](scripts/io_overcharge) | 38 | `io-overcharge-v1.0.0` |
 | [Arc Warden Utilities](scripts/arc_warden_utilities) | 108 | `arc-warden-utilities-v1.1.0` |
-| [Back Cast](scripts/backwards_cast) | 91 | `backwards-cast-v1.0.0` |
+| [Back Cast](scripts/backwards_cast) | 92 | `backwards-cast-v1.0.0` |
 | [Forge Spirit Farm (Beta)](scripts/forge_spirit_farm_beta) | 24 | `forge-spirit-farm-beta-v0.1.0-beta.1` |
 | [Selection Camera](scripts/selection_camera) | 20 | `selection-camera-v1.1.0` |
 | [Spirit Breaker Combo & Ghoul 1000-7](scripts/spirit_breaker_bara) | 30 | `spirit-breaker-bara-v1.0.0` |
-| [1000-7 Counter](scripts/ghoul_counter) | 96 | `ghoul-counter-v1.0.0` |
-| [Invoker Jarvis](scripts/invoker_jarvis) | 163 | `v1.3.1` |
-| [TikTok](scripts/umbrella_tiktok) | 688 | `v1.3.4` |
+| [1000-7 Counter](scripts/ghoul_counter) | 99 | `ghoul-counter-v1.0.0` |
+| [Invoker Jarvis](scripts/invoker_jarvis) | 164 | `v1.3.1` |
+| [TikTok](scripts/umbrella_tiktok) | 693 | `v1.3.4` |
 | [Invoker AutoStack](scripts/invoker_autostack) | 190 | `v1.4.2` |
-| [Old Last Match](scripts/old_last_match) | 86 | `old-last-match-v1.0.0` |
-| [Unusual Secret](scripts/unusual_secret) | 88 | `unusual-secret-v2.1.0` |
+| [Old Last Match](scripts/old_last_match) | 89 | `old-last-match-v1.0.0` |
+| [Unusual Secret](scripts/unusual_secret) | 89 | `unusual-secret-v2.1.0` |
 | [Atmospheric Fog Restorer](scripts/atmospheric_fog) | 37 | `atmospheric-fog-v1.0.0` |
 | [Windranger Powershot Killsteal](scripts/windranger_powershot) | 60 | `windranger-powershot-v1.0.0` |
 | [MoM Sabre Abuse](scripts/mom_sabre_abuse) | 26 | `mom-sabre-abuse-v2.0.0` |
@@ -674,13 +674,13 @@ This third-party library is by qfun (qfun_g9s), not my script.
 | [Tinker Helper](scripts/tinker_helper) | 142 | `tinker-helper-v1.0.1` |
 | [Old HUD](scripts/old_hud) | 35 | `old-hud-v1.0.0` |
 | [Illusion Tracker](scripts/illusion_tracker) | 23 | `illusion-tracker-v1.0.0` |
-| [Arc Warden Clone Safe Me](scripts/arc_warden_clone_safe_me) | 43 | `arc-warden-clone-safe-me-v1.0.0` |
+| [Arc Warden Clone Safe Me](scripts/arc_warden_clone_safe_me) | 44 | `arc-warden-clone-safe-me-v1.0.0` |
 | [Arc Warden Multi Stack](scripts/arc_warden_multi_stack) | 40 | `arc-warden-multi-stack-v1.0.0` |
 | [Map Chat Troll](scripts/maptroll) | 61 | `maptroll-v1.0.0` |
-| [Creep Aggro](scripts/creep_aggro) | 105 | `creep-aggro-v1.0.0` |
+| [Creep Aggro](scripts/creep_aggro) | 106 | `creep-aggro-v1.0.0` |
 | [Nyx Assassin Auto Burrow](scripts/nyx_auto_burrow) | 29 | `nyx-auto-burrow-v1.0.0` |
-| [Dawnbreaker Solar Guardian Auto-Save Helper](scripts/dawnbreaker_solar_guardian) | 63 | `dawnbreaker-solar-guardian-v1.0.0` |
-| [Dota 1x6 Pack](scripts/dota1x6_pack) | 275 | `dota-1x6-pack-v1.0.0` |
+| [Dawnbreaker Solar Guardian Auto-Save Helper](scripts/dawnbreaker_solar_guardian) | 64 | `dawnbreaker-solar-guardian-v1.0.0` |
+| [Dota 1x6 Pack](scripts/dota1x6_pack) | 276 | `dota-1x6-pack-v1.0.0` |
 | [Kez Raptor Dance Dispel](scripts/kez_raptor_dispel) | 72 | `kez-raptor-dispel-v1.0.0` |
 | [Huskar Life Break](scripts/huskar_life_break) | 47 | `huskar-life-break-v1.0.0` |
 | [Dragon Camp Pull](scripts/dragon_camp_pull) | 1 | `dragon-camp-pull-v1.0` |
@@ -690,13 +690,13 @@ This third-party library is by qfun (qfun_g9s), not my script.
 | [Hoodwink Blast Off Catch](scripts/hoodwink_bushwhack_techies) | 50 | `hoodwink-bushwhack-techies-v1.0.0` |
 | [Ringmaster Eul Combo](scripts/ringmaster_eul_combo) | 33 | `ringmaster-eul-combo-v1.0.0` |
 | [Spirit Breaker Charge Combo](scripts/spirit_breaker_charge) | 57 | `spirit-breaker-charge-v1.0.0` |
-| [Ward Predictor](scripts/ward_predictor) | 109 | `ward-predictor-v1.0.0` |
+| [Ward Predictor](scripts/ward_predictor) | 110 | `ward-predictor-v1.0.0` |
 | [Invoker SS](scripts/invoker_ss) | 28 | `invoker-ss-v138` |
 | [Sentry](scripts/sentry) | 42 | `sentry-v1.0.0` |
-| [Changer](scripts/changer) | 78 | `burning-changer-alternate-v1.0.0` |
+| [Changer](scripts/changer) | 79 | `burning-changer-alternate-v1.0.0` |
 | [Self Play](scripts/self_play_bot) | 24 | `self-play-v1.0.1` |
 | [Farm Pattern 2.5](scripts/farm_pattern) | 78 | `farm-pattern-v2.5` |
-| [Win Condition Engine](scripts/win_condition_engine) | 252 | `win-condition-engine-v1.0.0` |
+| [Win Condition Engine](scripts/win_condition_engine) | 255 | `win-condition-engine-v1.0.0` |
 | [Invoker (beta)](scripts/invoker_beta) | 181 | `invoker-beta-v1.0.0` |
 | [Kez Combo](scripts/kez_combo) | 104 | `kez-combo-v1.0.0` |
 | [Techies Combo](scripts/techies_combo) | 108 | `techies-combo-v1.0.0` |
@@ -720,44 +720,44 @@ This third-party library is by qfun (qfun_g9s), not my script.
 | [Control Ally](scripts/control_ally) | 43 | `control-ally-v1.0.0` |
 | [Eul / Wind Waker Blink Helper](scripts/eul_wind_waker_blink_helper) | 28 | `eul-wind-waker-blink-helper-v1.0.0` |
 | [Dark Carnival Path Tokens](scripts/dark_carnival_path_tokens) | 25 | `dark-carnival-path-tokens-v1.0.0` |
-| [Lone Druid Bear AI Deluxe](scripts/lone_druid_bear_ai_deluxe) | 127 | `lone-druid-bear-ai-deluxe-v1.0.0` |
+| [Lone Druid Bear AI Deluxe](scripts/lone_druid_bear_ai_deluxe) | 128 | `lone-druid-bear-ai-deluxe-v1.0.0` |
 | [Lina Hero Brain](scripts/lina_hero_brain) | 55 | `v0.5.173` |
 | [Sniper Hero Brain](scripts/sniper_hero_brain) | 203 | `v6.15.277` |
-| [Ward Triangulator](scripts/ward_triangulator) | 64 | `ward-triangulator-v1.0.0` |
+| [Ward Triangulator](scripts/ward_triangulator) | 65 | `ward-triangulator-v1.0.0` |
 | [Muerta Dead Shot](scripts/muerta_dead_shot) | 26 | `muerta-dead-shot-v1.0.0` |
 | [Enemy Cooldowns](scripts/enemy_cooldowns) | 17 | `enemy-cooldowns-v1.0.0` |
 | [Can Teleport Out](scripts/can_teleport_out) | 15 | `can-teleport-out-v1.0.0` |
-| [Auto Courier Gem](scripts/auto_courier_gem) | 48 | `auto-courier-gem-v1.0.0` |
-| [Camp Stacker](scripts/stacker) | 133 | `camp-stacker-v1.0.0` |
+| [Auto Courier Gem](scripts/auto_courier_gem) | 50 | `auto-courier-gem-v1.0.0` |
+| [Camp Stacker](scripts/stacker) | 134 | `camp-stacker-v1.0.0` |
 | [Auto-Ruin](scripts/auto_ruin) | 17 | `auto-ruin-v1.0.0` |
-| [Broodmother Helper](scripts/broodmother_helper) | 15 | `broodmother-helper-v2.1` |
-| [Script Market](scripts/market) | 107 | `market-v1.0.0` |
-| [MMR Tracker Ultimate](scripts/mmr_tracker_ultimate) | 90 | `mmr-tracker-ultimate-v1.0.0` |
-| [Glyph Timer](scripts/glyph_timer) | 194 | `glyph-timer-v1.0.0` |
+| [Broodmother Helper](scripts/broodmother_helper) | 16 | `broodmother-helper-v2.1` |
+| [Script Market](scripts/market) | 110 | `market-v1.0.0` |
+| [MMR Tracker Ultimate](scripts/mmr_tracker_ultimate) | 91 | `mmr-tracker-ultimate-v1.0.0` |
+| [Glyph Timer](scripts/glyph_timer) | 195 | `glyph-timer-v1.0.0` |
 | [Rampage Timer](scripts/rampage_timer_h) | 9 | `rampage-timer-h-v1.0.0` |
 | [PT Mana Abuse](scripts/pt_mana_abuse) | 23 | `pt-mana-abuse-ctx-v1.0.0` |
-| [Lone Druid Bear AI Deluxe](scripts/lone_druid_bear_ai_deluxe) | 127 | `lone-druid-bear-ai-deluxe-v1.0.0` |
-| [PudgeHook AI](scripts/pudge_hook_ai) | 84 | `pudge-hook-ai-v1.0.0` |
+| [Lone Druid Bear AI Deluxe](scripts/lone_druid_bear_ai_deluxe) | 128 | `lone-druid-bear-ai-deluxe-v1.0.0` |
+| [PudgeHook AI](scripts/pudge_hook_ai) | 85 | `pudge-hook-ai-v1.0.0` |
 | [Arc Warden Wave Pusher](scripts/arc_warden_wave_pusher) | 261 | `arc-warden-wave-pusher-v1.2.0` |
-| [Echo BKB Dodge](scripts/echo_bkb_dodge) | 59 | `echo-bkb-dodge-v1.2.0` |
-| [Force Staffer](scripts/force_staffer) | 20 | `force-staffer-v1.0.0` |
+| [Echo BKB Dodge](scripts/echo_bkb_dodge) | 60 | `echo-bkb-dodge-v1.2.0` |
+| [Force Staffer](scripts/force_staffer) | 21 | `force-staffer-v1.0.0` |
 | [AntiPause Helper](scripts/anti_pause_helper) | 30 | `anti-pause-helper-v1.0.0` |
 | [Shadow Shaman Ward Controller](scripts/shadow_shaman_ward_controller) | 32 | `shadow-shaman-ward-controller-v1.0.0` |
 | [Force Staff Direction](scripts/force_staff_direction) | 8 | `force-staff-direction-v1.0.0` |
-| [Terrorblade Sunder + Dagon](scripts/terrorblade_sunder_dagon) | 22 | `terrorblade-sunder-dagon-v1.0.0` |
+| [Terrorblade Sunder + Dagon](scripts/terrorblade_sunder_dagon) | 23 | `terrorblade-sunder-dagon-v1.0.0` |
 | [Venomancer Ward Controller](scripts/venomancer_ward_controller) | 23 | `venomancer-ward-controller-v1.0.0` |
-| [Cloud Radar](scripts/web_radar) | 532 | `web-radar-v2.6.2` |
-| [Murzik Kitty Widget](scripts/murzik) | 37 | `murzik-v1.0.0` |
+| [Cloud Radar](scripts/web_radar) | 536 | `web-radar-v2.6.2` |
+| [Murzik Kitty Widget](scripts/murzik) | 39 | `murzik-v1.0.0` |
 | [Трекер привычек](scripts/habits) | 18 | `habits-v1.0.0` |
 | [Калории](scripts/calories) | 16 | `calories-v1.0.0` |
 | [Календарь](scripts/calendar) | 11 | `calendar-v1.0.0` |
-| [Arc Warden Clone Pike](scripts/arc_warden_clone_pike) | 38 | `arc-warden-clone-pike-v1.0.0` |
-| [Dark Seer Illusion Control](scripts/dark_seer_illusions) | 110 | `dark-seer-illusions-v1.0.3` |
+| [Arc Warden Clone Pike](scripts/arc_warden_clone_pike) | 39 | `arc-warden-clone-pike-v1.0.0` |
+| [Dark Seer Illusion Control](scripts/dark_seer_illusions) | 111 | `dark-seer-illusions-v1.0.3` |
 | [Muerta Anti Techies](scripts/muerta_anti_techies) | 22 | `muerta-anti-techies-v1.0.0` |
 | [Arc Warden Auto Stack](scripts/avto_stak_arc_warden) | 30 | `avto-stak-arc-warden-v1.0.0` |
 | [Techies Legit](scripts/techies_legit) | 47 | `techies-legit-v1.0.0` |
-| [Dodger Utilities](scripts/dodger_utilities) | 72 | `dodger-utilities-v1.0.0` |
-| [History Changer](scripts/history_changer) | 403 | `history-changer-v1.0.4` |
+| [Dodger Utilities](scripts/dodger_utilities) | 73 | `dodger-utilities-v1.0.0` |
+| [History Changer](scripts/history_changer) | 405 | `history-changer-v1.0.4` |
 | [Chronosphere Helper](scripts/chronosphere_helper) | 49 | `chronosphere-helper-v1.0.0` |
 | [Invoker Tornado Guard](scripts/invoker_tornado_guard) | 51 | `invoker-tornado-guard-v1.0.0` |
 
@@ -766,5 +766,5 @@ This third-party library is by qfun (qfun_g9s), not my script.
   <img alt="Downloads over time" src=".github/stats/stats-light.svg" width="840">
 </picture>
 
-2026-12-06
+2026-12-07
 <!-- stats:end -->
